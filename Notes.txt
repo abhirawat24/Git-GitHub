@@ -1,0 +1,37 @@
+***********************************************************Git/ GitHub notes***************************************************
+
+
+Git - A virsion control system 
+
+a virsion control system is used to maintain the whole file or project, while it is also helpful to manage, view history, compair changes, see last modification or when or who made the changes on the project like the whole history of the project.
+
+
+Used as to make new versions of code while also maintaining the previous versions of the code.
+
+Blob - Binary Large Object , in git files and there versions are not represented by there name but by there hash name. everything is content-addressed.
+
+trees-  A tree is an object represents directory, holds blobs or sub- directories. it is a binary file that stores refrences to blobs and trees which are also named as hash of the tree.
+
+Commits-
+        A commit holds the current state of the repo, also named by SHA1 hash.
+        commit object = a node of the linked list.
+        every commit object has a pointer to the commit object.
+        from a commit you can view the history of the commit also the parent.
+        if the commit has multiple parent commits, than that perticular commit has been created by merging two branches.
+
+Git commands - 
+              i> clone- brings the repository hosted somewhere into folder or local machine
+              ii> add - track your files and changes in git
+              iii> commit - save your files in git
+              iv> push - upload your commits to a git repo, like GitHub
+              v> pull - download changes from a remote repo to local repo.
+
+
+git commands to solve conflicts 
+     i> git log --merge : produce the list of commits that are causing the conflits
+     ii> git diff : identify the differences between the states repositories or files.
+     iii> git checkout : used to undo changes made to the file, or for changing area.
+     iv> git reset --mixed : used to undo changes to the working directory and staging area.
+     v> git merge --abort : helps in exiting the merge process and returning back to the state before the merging began.
+     vi> git reset : used at the time of merge conflit to reset the conflicted files to their original state.
+
