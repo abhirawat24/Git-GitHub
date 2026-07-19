@@ -35,3 +35,22 @@ git commands to solve conflicts
      v> git merge --abort : helps in exiting the merge process and returning back to the state before the merging began.
      vi> git reset : used at the time of merge conflit to reset the conflicted files to their original state.
 
+GitHub multiple uses
+     i> Create new repositories.
+     ii> Manage Codebases, add existing local coadbases to GitHub.
+
+git init - (creates a github repository in the folder)                   
+got status (shows the status of the files if it has been added or not)
+git add. (adds all the files makes them ready to commit to the github file)
+git rm --cached <file name> (any file that you don't want in the staging area or not to be added can be removed by this command)
+git commit -m "first commit" (when we add a commit we most likely add a message here for example "first commit")
+git branch -M main
+git remote add origin https://github.com/____/__.git (the url of the github repository we want the commits to be made to should be written here)
+git remote -v (shows the repository associated with the files we are working on, can be used for fatching and pushing)
+git push -u origin main (pushes the updates made by us to the master or the main branch)
+git clone https://github.com/______/______.git (used to clone an existing repository from github to our local machine) 
+
+
+
+->we can eather update the edits or say the changes to main branch or create a branch
+-> GitHub keeps a history of the commits, a unique identifier is associated with each of the commits made while looking at the history showing the updated lines and the lines removed or editied.
